@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-agent-efficiency-metrics",
+    "description": "VICIdial Agent Efficiency Metrics: Stop Guessing Who's Actually Working",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "agent",
+        "efficiency",
+        "metrics"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-agent-efficiency-metrics/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialAgentEfficiencyMetrics\\": "src/"
+        }
+    }
+}
